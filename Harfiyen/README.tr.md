@@ -89,7 +89,7 @@ Aynı sitede ikinci oyun, [/sarki](https://harfiyen.furkantekkartal.com/sarki) a
 - **Sırayla**: her şarkı sıradaki oyuncunun. **Kapışma**: herkes dinler, ilk bağıran alır, sunucu kimin bildiğini seçer.
 - Şarkının adı yazılır ya da söylenir, çarktaki gibi toleransla kendiliğinden kontrol edilir (yazım hatası, büyük/küçük harf, Ç=C …). Yanlış cevabın cezası yok, dinlemeye devam edilir. Sözlü cevapta sunucu `Enter` ile cevabı açar ve karar verir: ✓, ½ (yalnız sanatçı, yarım puan) ya da ✗.
 - Parça çalarken mikrofon kapalıdır; şarkı sözü cevap yerine geçmez.
-- **193 şarkı**, 1990 ve sonrası Türkçe pop, Deezer popülerliğine göre üç seviye (Kolay 69 · Orta 66 · Zor 58) ve Karışık. Rövanşta önce çalınmamış şarkılar gelir; bir oyunda bir sanatçıdan en çok iki şarkı.
+- **162 şarkı**, 1990–2010 arası Türkçe pop, Deezer popülerliğine göre üç seviye (Kolay 57 · Orta 57 · Zor 48) ve Karışık. Rövanşta önce çalınmamış şarkılar gelir; bir oyunda bir sanatçıdan en çok iki şarkı.
 - Ses dosyası barındırılmaz: oyun resmî 30 saniyelik önizlemeleri (Apple Music, yedeği Deezer) doğrudan onların sunucularından çalar ve baştaki sessiz açılışı atlar; her parça ilk gerçek notadan başlar.
 
 ![Harfiyen Nota kurulum](images/10-nota-setup.png)

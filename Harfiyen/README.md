@@ -89,7 +89,7 @@ A second game on the same site, at [/sarki](https://harfiyen.furkantekkartal.com
 - **Sırayla** (in turns): every song belongs to the next player. **Kapışma** (free-for-all): everyone listens, the first to shout takes it and the host picks who.
 - The title is typed or spoken and checked automatically, with the same tolerance as the wheel (typos, case, Ç=C …). A wrong guess costs nothing; keep listening. For spoken answers the host presses `Enter` to reveal and judges: ✓, ½ (artist only, half points) or ✗.
 - The microphone is switched off while a clip plays, so the lyrics can't answer for you.
-- **193 songs**, Turkish pop from 1990 on, in three levels (Kolay 69 · Orta 66 · Zor 58) ranked by Deezer popularity; plus Karışık. A rematch deals unplayed songs first, at most two per artist in a game.
+- **162 songs**, Turkish pop from 1990 to 2010, in three levels (Kolay 57 · Orta 57 · Zor 48) ranked by Deezer popularity; plus Karışık. A rematch deals unplayed songs first, at most two per artist in a game.
 - No audio is hosted: the game plays the official 30-second previews (Apple Music, with Deezer as a fallback) straight from their CDNs and skips the fade-in, so each clip starts on the first real note.
 
 ![Harfiyen Nota setup](images/10-nota-setup.png)
