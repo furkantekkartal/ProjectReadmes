@@ -18,7 +18,7 @@ A letter-wheel quiz for game nights. A laptop is plugged into the TV, one person
 
 ## How a game goes
 
-1. **Setup:** pick 1–6 players and type their names, choose the categories (Music, Film & TV, Art & Literature, General Knowledge) and the time per player (2–5 minutes, 3 by default).
+1. **Setup:** pick 1–6 players and type their names, choose the categories (Music, Film & TV, Art & Literature, General Knowledge), the difficulty (1–5), how answers are given and the time per player (2–5 minutes, 3 by default).
 2. **Turn screen:** the next player's name fills the TV. The host presses <kbd>Space</kbd> when they are ready and their clock starts.
 3. **The wheel:** the current letter glows, the clue is shown large, the answer stays hidden.
    - Right answer → the letter turns green and the same player goes on.
@@ -30,7 +30,24 @@ A letter-wheel quiz for game nights. A laptop is plugged into the TV, one person
 ![Turn screen](images/02-turn.png)
 ![Playing](images/03-game.png)
 
-## Host keys
+## Answering
+
+- **Typed:** the answer box is always focused; type and press <kbd>Enter</kbd>. Small typos, upper/lower case and Turkish letters (Ç=C, Ş=S, Ğ=G, İ=I, Ö=O, Ü=U) are forgiven, and a surname alone is enough ("Yılmaz" for Cem Yılmaz). A word that already appears in the clue does not count on its own.
+- **Spoken (Chrome / Edge):** with the microphone allowed, saying the right answer turns the letter green by itself; saying "pas" passes. Whatever else is heard is written into the box, so <kbd>Enter</kbd> settles it.
+- **Read aloud:** the letter and the clue are read out in Turkish, and the clock waits while it reads. What the speakers say is filtered out of what the microphone hears.
+- **Difficulty 1–5:** every clue carries a level; a game deals the clues closest to the chosen level.
+
+## Host keys (typed mode)
+
+| Key | Action |
+|---|---|
+| <kbd>Enter</kbd> | Check the typed answer |
+| <kbd>Tab</kbd> or "pas" | Pass |
+| <kbd>↑</kbd> / <kbd>↓</kbd> | Count as right / wrong (host's call) |
+| <kbd>Ctrl+Z</kbd> | Undo the last call |
+| <kbd>Esc</kbd> | Pause |
+
+## Host keys (host-only mode)
 
 | Key | Action |
 |---|---|
@@ -56,8 +73,8 @@ The answer is hidden on the TV. If the laptop's screen is *extended* to the TV i
 
 ## Questions
 
-- **461 clues** in Turkish across four categories, every letter of the Turkish alphabet covered at least three times per category. Letters such as Ğ, I, Ö and Ü use "contains" clues where few words start with them.
-- Kept easy to medium: well-known Turkish and international songs, films, series, books, painters, places and everyday facts.
+- **551 clues** in Turkish across four categories, every letter of the Turkish alphabet covered at least three times per category. Letters such as Ğ, I, Ö and Ü use "contains" clues where few words start with them.
+- Levels 1–5, most of them easy to medium: well-known Turkish and international songs, films, series, books, painters, places and everyday facts.
 - When the wheels are dealt, a clue never sits on the same wheel as another clue that gives its answer away.
 - The browser remembers which clues were used, so a rematch deals fresh ones first.
 
