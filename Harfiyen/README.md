@@ -81,8 +81,22 @@ The answer is hidden on the TV. If the laptop's screen is *extended* to the TV i
 ![Results](images/08-results.png)
 ![All answers](images/09-answers.png)
 
+## Song mode: Harfiyen Nota
+
+A second game on the same site, at [/sarki](https://harfiyen.furkantekkartal.com/sarki) (or **🎵 Şarkı** at the top of the setup screen): guess Turkish pop songs from a split second of audio.
+
+- Each song starts with **½ second**. If nobody knows it, step up to 1, 2, 3, 4 or 5 seconds (keys `1`–`6`). The less you needed, the more you score: **10 / 8 / 6 / 4 / 3 / 2** points.
+- **Sırayla** (in turns): every song belongs to the next player. **Kapışma** (free-for-all): everyone listens, the first to shout takes it and the host picks who.
+- The title is typed or spoken and checked automatically, with the same tolerance as the wheel (typos, case, Ç=C …). A wrong guess costs nothing; keep listening. For spoken answers the host presses `Enter` to reveal and judges: ✓, ½ (artist only, half points) or ✗.
+- The microphone is switched off while a clip plays, so the lyrics can't answer for you.
+- **193 songs**, Turkish pop from 1990 on, in three levels (Kolay 69 · Orta 66 · Zor 58) ranked by Deezer popularity; plus Karışık. A rematch deals unplayed songs first, at most two per artist in a game.
+- No audio is hosted: the game plays the official 30-second previews (Apple Music, with Deezer as a fallback) straight from their CDNs and skips the fade-in, so each clip starts on the first real note.
+
+![Harfiyen Nota setup](images/10-nota-setup.png)
+![Listening](images/11-nota-listen.png)
+
 ## Under the hood
 
-- One static page (`index.html` + `sorular.js`), plain JavaScript, no build step, no dependencies. Sounds are synthesised with the Web Audio API.
+- Static pages (`index.html` + `sorular.js`, `sarki.html` + `sarkilar.js`), plain JavaScript, no build step, no dependencies. Sounds are synthesised with the Web Audio API.
 - The game state is saved to `localStorage` every few seconds: a refresh or a closed tab resumes where it left off.
 - Served by an `nginx:alpine` container behind the furkantekkartal.com gateway (project 24).

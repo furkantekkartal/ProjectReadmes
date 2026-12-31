@@ -81,8 +81,22 @@ Cevap TV'de gizlidir. Laptop ekranı TV'ye *yansıtılmak* yerine *genişletilir
 ![Sonuç](images/08-results.png)
 ![Tüm cevaplar](images/09-answers.png)
 
+## Şarkı modu: Harfiyen Nota
+
+Aynı sitede ikinci oyun, [/sarki](https://harfiyen.furkantekkartal.com/sarki) adresinde (ya da kurulum ekranının üstündeki **🎵 Şarkı**): Türkçe pop şarkıları saniyelik parçalardan bilmece.
+
+- Her şarkı **½ saniyeyle** başlar. Bilen çıkmazsa 1, 2, 3, 4 ya da 5 saniyeye geçilir (`1`–`6` tuşları). Ne kadar az dinlerseniz o kadar çok puan: **10 / 8 / 6 / 4 / 3 / 2**.
+- **Sırayla**: her şarkı sıradaki oyuncunun. **Kapışma**: herkes dinler, ilk bağıran alır, sunucu kimin bildiğini seçer.
+- Şarkının adı yazılır ya da söylenir, çarktaki gibi toleransla kendiliğinden kontrol edilir (yazım hatası, büyük/küçük harf, Ç=C …). Yanlış cevabın cezası yok, dinlemeye devam edilir. Sözlü cevapta sunucu `Enter` ile cevabı açar ve karar verir: ✓, ½ (yalnız sanatçı, yarım puan) ya da ✗.
+- Parça çalarken mikrofon kapalıdır; şarkı sözü cevap yerine geçmez.
+- **193 şarkı**, 1990 ve sonrası Türkçe pop, Deezer popülerliğine göre üç seviye (Kolay 69 · Orta 66 · Zor 58) ve Karışık. Rövanşta önce çalınmamış şarkılar gelir; bir oyunda bir sanatçıdan en çok iki şarkı.
+- Ses dosyası barındırılmaz: oyun resmî 30 saniyelik önizlemeleri (Apple Music, yedeği Deezer) doğrudan onların sunucularından çalar ve baştaki sessiz açılışı atlar; her parça ilk gerçek notadan başlar.
+
+![Harfiyen Nota kurulum](images/10-nota-setup.png)
+![Dinleme](images/11-nota-listen.png)
+
 ## Teknik
 
-- Tek statik sayfa (`index.html` + `sorular.js`), düz JavaScript, derleme adımı ve bağımlılık yok. Sesler Web Audio API ile üretilir.
+- Statik sayfalar (`index.html` + `sorular.js`, `sarki.html` + `sarkilar.js`), düz JavaScript, derleme adımı ve bağımlılık yok. Sesler Web Audio API ile üretilir.
 - Oyun durumu birkaç saniyede bir `localStorage`'a yazılır: sayfa yenilenirse ya da sekme kapanırsa kaldığı yerden devam eder.
 - furkantekkartal.com ağ geçidinin arkasında bir `nginx:alpine` konteynerinde çalışır (proje 24).

@@ -19,7 +19,7 @@
 | 📊 **Deneme Takip Sistemi** | Deneme sınavı takibi: Excel sonuç dosyaları öğrenci bazlı dashboard ve trend grafiklerine dönüşür (giriş korumalı) | [Aç](http://examvisualizer.furkantekkartal.com) | [Türkçe](ExamVisualizer/README.tr.md) · [English](ExamVisualizer/README.md) |
 | 🚗 **NSW Sürüş Testi** | NSW sürücü sınavı kılavuzu: 32 animasyonlu Türkçe ders, sayfaya gömülü sesli anlatım, skor kağıdı okuyucu ve 15 soruluk sınav | [Aç](https://surus.furkantekkartal.com) | [English](SurusTesti/README.md) · [Türkçe](SurusTesti/README.tr.md) |
 | 🤖 **Telegram Skills** | Telegram asistan botumun kontrol odası: her yetenek son çalışmasıyla bir kart, canlı akış ve aç/kapat anahtarı (şifre korumalı; tasarım Google Stitch) | [Aç](https://skills.furkantekkartal.com) | [English](TelegramSkills/README.md) · [Türkçe](TelegramSkills/README.tr.md) |
-| 🔤 **Harfiyen** | Arkadaş geceleri için TV'de oynanan harf çarkı bilgi yarışması: her oyuncuya 29 harflik Türkçe çark ve üç dakika | [Aç](https://harfiyen.furkantekkartal.com) | [English](Harfiyen/README.md) · [Türkçe](Harfiyen/README.tr.md) |
+| 🔤 **Harfiyen** | Arkadaş geceleri için TV'de oynanan harf çarkı bilgi yarışması: her oyuncuya 29 harflik Türkçe çark ve üç dakika; ayrıca ½–5 saniyelik Türkçe pop şarkı tahmin modu | [Aç](https://harfiyen.furkantekkartal.com) | [English](Harfiyen/README.md) · [Türkçe](Harfiyen/README.tr.md) |
 
 **Demo hesaplar:** Giriş gerektiren her uygulamada kullanıcı adı `demo`, şifre `demo1234`.
 
