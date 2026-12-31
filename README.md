@@ -19,6 +19,7 @@ Detailed, screenshot-driven documentation for every application running at [furk
 | 📊 **Exam Visualizer** | Mock-exam tracking: Excel result sheets become per-student dashboards and trend charts (login protected) | [Open](http://examvisualizer.furkantekkartal.com) | [English](ExamVisualizer/README.md) · [Türkçe](ExamVisualizer/README.tr.md) |
 | 🚗 **NSW Sürüş Testi** | Transport for NSW's driving-test guide as 32 animated Turkish lessons with narration baked into the page, plus a score-sheet reader and a 15-question exam | [Open](https://surus.furkantekkartal.com) | [English](SurusTesti/README.md) · [Türkçe](SurusTesti/README.tr.md) |
 | 🤖 **Telegram Skills** | Control room of my Telegram assistant bot: every skill as a card with its last run, a live feed and an on/off switch (password protected; design by Google Stitch) | [Open](https://skills.furkantekkartal.com) | [English](TelegramSkills/README.md) · [Türkçe](TelegramSkills/README.tr.md) |
+| 🔤 **Harfiyen** | Letter-wheel quiz for game nights, played on the TV from a laptop: a 29-letter Turkish wheel and three minutes per player | [Open](https://harfiyen.furkantekkartal.com) | [English](Harfiyen/README.md) · [Türkçe](Harfiyen/README.tr.md) |
 
 **Demo accounts:** every app that needs a login accepts username `demo`, password `demo1234`.
 
